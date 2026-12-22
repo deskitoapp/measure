@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.3
+
+- Windows: new installer (`.msi`). Installs for your user only, no administrator rights; adds Deskito Measure to the Start menu (Deskito group) and to Settings > Apps. Your data stays when you update or uninstall. The portable ZIP is still available.
+
 ## 1.1.2
 
 - Windows: the analysis engine now ships as an optimised build, so processing is much faster. Same features.
