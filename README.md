@@ -22,7 +22,7 @@
 <a href="https://www.deskito.app/en/measure">Website</a>
 </p>
 
-<p align="center"><img src="assets/windows.png" width="860" alt="Deskito Measure running on Windows 11"></p>
+<p align="center"><img src="assets/windows.png" width="860" alt="Deskito Measure running on Windows"></p>
 
 Deskito Measure counts small parts and estimates their size in millimetres from one photo. Spread the parts next to a scale reference (a printable A4 mat, a bank-card-sized card or an A4 sheet), take a photo and see the total, size groups such as M6 × 30, and the pieces that need a second look. Everything runs on the device.
 
